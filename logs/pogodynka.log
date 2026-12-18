@@ -1,0 +1,84 @@
+2026-12-18T10:32:29.718+01:00  INFO 17088 --- [jpa] [main] com.example.jpa.JpaApplication           : Starting JpaApplication using Java 21.0.13.1 with PID 17088 (C:\Users\sykus\Desktop\AI2\spring-jpa\target\classes started by sykus in C:\Users\sykus\Desktop\AI2\spring-jpa)
+2026-12-18T10:32:29.720+01:00  INFO 17088 --- [jpa] [main] com.example.jpa.JpaApplication           : No active profile set, falling back to 1 default profile: "default"
+2026-12-18T10:32:30.173+01:00  INFO 17088 --- [jpa] [main] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-12-18T10:32:30.210+01:00  INFO 17088 --- [jpa] [main] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 24 ms. Found 2 JPA repository interfaces.
+2026-12-18T10:32:30.443+01:00  INFO 17088 --- [jpa] [main] o.s.boot.tomcat.TomcatWebServer          : Tomcat initialized with port 8080 (http)
+2026-12-18T10:32:30.451+01:00  INFO 17088 --- [jpa] [main] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2026-12-18T10:32:30.451+01:00  INFO 17088 --- [jpa] [main] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/11.0.27]
+2026-12-18T10:32:30.478+01:00  INFO 17088 --- [jpa] [main] b.w.c.s.WebApplicationContextInitializer : Root WebApplicationContext: initialization completed in 729 ms
+2026-12-18T10:32:30.562+01:00  INFO 17088 --- [jpa] [main] org.hibernate.orm.jpa                    : HHH008540: Processing PersistenceUnitInfo [name: default]
+2026-12-18T10:32:30.595+01:00  INFO 17088 --- [jpa] [main] org.hibernate.orm.core                   : HHH000001: Hibernate ORM core version 7.4.15.Final
+2026-12-18T10:32:30.878+01:00  INFO 17088 --- [jpa] [main] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
+2026-12-18T10:32:30.899+01:00  INFO 17088 --- [jpa] [main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Starting...
+2026-12-18T10:32:31.039+01:00  INFO 17088 --- [jpa] [main] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Added connection conn0: url=jdbc:h2:file:./db/testdb user=MYUSER
+2026-12-18T10:32:31.040+01:00  INFO 17088 --- [jpa] [main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Start completed.
+2026-12-18T10:32:31.079+01:00  INFO 17088 --- [jpa] [main] org.hibernate.orm.connections.pooling    : HHH10001005: Database info:
+	Database JDBC URL [jdbc:h2:file:./db/testdb]
+	Database driver: H2 JDBC Driver
+	Database dialect: H2Dialect
+	Database version: 2.5.252
+	Default catalog/schema: TESTDB/PUBLIC
+	Autocommit mode: undefined/unknown
+	Isolation level: READ_COMMITTED [default READ_COMMITTED]
+	JDBC fetch size: 100
+	Pool: DataSourceConnectionProvider
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+2026-12-18T10:32:31.646+01:00  INFO 17088 --- [jpa] [main] org.hibernate.orm.core                   : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2026-12-18T10:32:31.690+01:00  INFO 17088 --- [jpa] [main] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-12-18T10:32:31.738+01:00  INFO 17088 --- [jpa] [main] o.s.d.j.r.query.QueryEnhancerFactories   : Hibernate is in classpath; If applicable, HQL parser will be used.
+2026-12-18T10:32:31.984+01:00  WARN 17088 --- [jpa] [main] JpaBaseConfiguration$JpaWebConfiguration : spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2026-12-18T10:32:32.248+01:00  INFO 17088 --- [jpa] [main] o.s.b.h.a.H2ConsoleAutoConfiguration     : H2 console available at '/h2-console'. Database available at 'jdbc:h2:file:./db/testdb'
+2026-12-18T10:32:32.275+01:00  INFO 17088 --- [jpa] [main] o.s.boot.tomcat.TomcatWebServer          : Tomcat started on port 8080 (http) with context path '/'
+2026-12-18T10:32:32.280+01:00  INFO 17088 --- [jpa] [main] com.example.jpa.JpaApplication           : Started JpaApplication in 2.846 seconds (process running for 3.696)
+2026-12-18T10:32:32.580+01:00  INFO 17088 --- [jpa] [main] com.example.jpa.config.DataInitializer   : Zainicjalizowano baze: 2 lokalizacje, 5 pomiarow
+2026-12-18T10:32:35.452+01:00  INFO 17088 --- [jpa] [http-nio-8080-exec-1] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-12-18T10:32:35.452+01:00  INFO 17088 --- [jpa] [http-nio-8080-exec-1] o.s.web.servlet.DispatcherServlet        : Initializing Servlet 'dispatcherServlet'
+2026-12-18T10:32:35.453+01:00  INFO 17088 --- [jpa] [http-nio-8080-exec-1] o.s.web.servlet.DispatcherServlet        : Completed initialization in 1 ms
+2026-12-18T10:32:35.492+01:00  INFO 17088 --- [jpa] [http-nio-8080-exec-1] c.example.jpa.api.WeatherApiController   : Pobrano liste lokalizacji: 2 rekordow
+2026-12-18T10:32:35.535+01:00  INFO 17088 --- [jpa] [http-nio-8080-exec-1] ACCESS                                   : GET /api/locations -> 200 (78 ms) | klient: 0:0:0:0:0:0:0:1 | origin: null | user-agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36
+2026-12-18T10:32:40.478+01:00  INFO 17088 --- [jpa] [http-nio-8080-exec-3] c.example.jpa.api.WeatherApiController   : Pobrano pomiary dla lokalizacji id=1 (Szczecin): 3 rekordow
+2026-12-18T10:32:40.480+01:00  INFO 17088 --- [jpa] [http-nio-8080-exec-3] ACCESS                                   : GET /api/locations/1/measurements -> 200 (20 ms) | klient: 0:0:0:0:0:0:0:1 | origin: null | user-agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36
+2026-12-18T10:32:54.609+01:00  WARN 17088 --- [jpa] [http-nio-8080-exec-4] c.example.jpa.api.WeatherApiController   : Nie znaleziono lokalizacji id=99
+2026-12-18T10:32:54.616+01:00  INFO 17088 --- [jpa] [http-nio-8080-exec-4] ACCESS                                   : GET /api/locations/99 -> 404 (8 ms) | klient: 0:0:0:0:0:0:0:1 | origin: null | user-agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36
+2026-12-18T10:32:58.347+01:00  WARN 17088 --- [jpa] [http-nio-8080-exec-5] c.example.jpa.api.ApiExceptionHandler    : Niepoprawna wartosc parametru 'id': abc
+2026-12-18T10:32:58.348+01:00  INFO 17088 --- [jpa] [http-nio-8080-exec-5] ACCESS                                   : GET /api/locations/abc -> 400 (4 ms) | klient: 0:0:0:0:0:0:0:1 | origin: null | user-agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36
+2026-12-18T10:35:31.621+01:00  INFO 17088 --- [jpa] [http-nio-8080-exec-6] c.example.jpa.api.WeatherApiController   : Pobrano liste lokalizacji: 2 rekordow
+2026-12-18T10:35:31.622+01:00  INFO 17088 --- [jpa] [http-nio-8080-exec-6] ACCESS                                   : GET /api/locations -> 200 (13 ms) | klient: 0:0:0:0:0:0:0:1 | origin: http://localhost:53660 | user-agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36
+2026-12-18T10:40:46.599+01:00  INFO 17088 --- [jpa] [http-nio-8080-exec-8] c.example.jpa.api.WeatherApiController   : Pobrano liste lokalizacji: 2 rekordow
+2026-12-18T10:40:46.600+01:00  INFO 17088 --- [jpa] [http-nio-8080-exec-8] ACCESS                                   : GET /api/locations -> 200 (4 ms) | klient: 0:0:0:0:0:0:0:1 | origin: http://localhost:53660 | user-agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36
+2026-12-18T10:43:55.340+01:00  INFO 17088 --- [jpa] [http-nio-8080-exec-10] c.example.jpa.api.WeatherApiController   : Pobrano liste lokalizacji: 2 rekordow
+2026-12-18T10:43:55.340+01:00  INFO 17088 --- [jpa] [http-nio-8080-exec-10] ACCESS                                   : GET /api/locations -> 200 (2 ms) | klient: 0:0:0:0:0:0:0:1 | origin: http://localhost:53660 | user-agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36
+2026-12-18T10:44:13.482+01:00  INFO 17088 --- [jpa] [http-nio-8080-exec-1] c.example.jpa.api.WeatherApiController   : Pobrano liste lokalizacji: 2 rekordow
+2026-12-18T10:44:13.483+01:00  INFO 17088 --- [jpa] [http-nio-8080-exec-1] ACCESS                                   : GET /api/locations -> 200 (2 ms) | klient: 0:0:0:0:0:0:0:1 | origin: http://localhost:53660 | user-agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36
+2026-12-18T10:45:45.060+01:00  INFO 17088 --- [jpa] [http-nio-8080-exec-3] c.example.jpa.api.WeatherApiController   : Pobrano lokalizacje id=1 (Szczecin, PL)
+2026-12-18T10:45:45.061+01:00  INFO 17088 --- [jpa] [http-nio-8080-exec-3] ACCESS                                   : GET /api/locations/1 -> 200 (2 ms) | klient: 0:0:0:0:0:0:0:1 | origin: http://localhost:53660 | user-agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36
+2026-12-18T10:45:45.061+01:00  INFO 17088 --- [jpa] [http-nio-8080-exec-4] c.example.jpa.api.WeatherApiController   : Pobrano pomiary dla lokalizacji id=1 (Szczecin): 3 rekordow
+2026-12-18T10:45:45.062+01:00  INFO 17088 --- [jpa] [http-nio-8080-exec-4] ACCESS                                   : GET /api/locations/1/measurements -> 200 (3 ms) | klient: 0:0:0:0:0:0:0:1 | origin: http://localhost:53660 | user-agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36
+2026-12-18T10:46:14.447+01:00  INFO 17088 --- [jpa] [http-nio-8080-exec-5] c.example.jpa.api.WeatherApiController   : Pobrano liste lokalizacji: 2 rekordow
+2026-12-18T10:46:14.448+01:00  INFO 17088 --- [jpa] [http-nio-8080-exec-5] ACCESS                                   : GET /api/locations -> 200 (3 ms) | klient: 0:0:0:0:0:0:0:1 | origin: http://localhost:53660 | user-agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36
+2026-12-18T10:46:15.208+01:00  INFO 17088 --- [jpa] [http-nio-8080-exec-6] c.example.jpa.api.WeatherApiController   : Pobrano lokalizacje id=2 (Police, PL)
+2026-12-18T10:46:15.208+01:00  INFO 17088 --- [jpa] [http-nio-8080-exec-7] c.example.jpa.api.WeatherApiController   : Pobrano pomiary dla lokalizacji id=2 (Police): 2 rekordow
+2026-12-18T10:46:15.208+01:00  INFO 17088 --- [jpa] [http-nio-8080-exec-6] ACCESS                                   : GET /api/locations/2 -> 200 (2 ms) | klient: 0:0:0:0:0:0:0:1 | origin: http://localhost:53660 | user-agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36
+2026-12-18T10:46:15.208+01:00  INFO 17088 --- [jpa] [http-nio-8080-exec-7] ACCESS                                   : GET /api/locations/2/measurements -> 200 (2 ms) | klient: 0:0:0:0:0:0:0:1 | origin: http://localhost:53660 | user-agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36
+2026-12-18T10:50:38.202+01:00  INFO 17088 --- [jpa] [http-nio-8080-exec-10] c.example.jpa.api.WeatherApiController   : Pobrano liste lokalizacji: 2 rekordow
+2026-12-18T10:50:38.202+01:00  INFO 17088 --- [jpa] [http-nio-8080-exec-10] ACCESS                                   : GET /api/locations -> 200 (2 ms) | klient: 0:0:0:0:0:0:0:1 | origin: http://localhost:53660 | user-agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36
+2026-12-18T10:50:41.623+01:00  INFO 17088 --- [jpa] [http-nio-8080-exec-1] c.example.jpa.api.WeatherApiController   : Pobrano liste lokalizacji: 2 rekordow
+2026-12-18T10:50:41.624+01:00  INFO 17088 --- [jpa] [http-nio-8080-exec-1] ACCESS                                   : GET /api/locations -> 200 (3 ms) | klient: 0:0:0:0:0:0:0:1 | origin: http://localhost:53660 | user-agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36
+2026-12-18T10:50:58.958+01:00  INFO 17088 --- [jpa] [http-nio-8080-exec-2] c.example.jpa.api.WeatherApiController   : Pobrano liste lokalizacji: 2 rekordow
+2026-12-18T10:50:58.959+01:00  INFO 17088 --- [jpa] [http-nio-8080-exec-2] ACCESS                                   : GET /api/locations -> 200 (3 ms) | klient: 0:0:0:0:0:0:0:1 | origin: http://localhost:53660 | user-agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36
+2026-12-18T10:51:24.080+01:00  INFO 17088 --- [jpa] [http-nio-8080-exec-3] c.example.jpa.api.WeatherApiController   : Pobrano lokalizacje id=1 (Szczecin, PL)
+2026-12-18T10:51:24.081+01:00  INFO 17088 --- [jpa] [http-nio-8080-exec-4] c.example.jpa.api.WeatherApiController   : Pobrano pomiary dla lokalizacji id=1 (Szczecin): 3 rekordow
+2026-12-18T10:51:24.081+01:00  INFO 17088 --- [jpa] [http-nio-8080-exec-3] ACCESS                                   : GET /api/locations/1 -> 200 (2 ms) | klient: 0:0:0:0:0:0:0:1 | origin: http://localhost:53660 | user-agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36
+2026-12-18T10:51:24.081+01:00  INFO 17088 --- [jpa] [http-nio-8080-exec-4] ACCESS                                   : GET /api/locations/1/measurements -> 200 (2 ms) | klient: 0:0:0:0:0:0:0:1 | origin: http://localhost:53660 | user-agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36
+2026-12-18T10:51:35.923+01:00  INFO 17088 --- [jpa] [http-nio-8080-exec-5] c.example.jpa.api.WeatherApiController   : Pobrano liste lokalizacji: 2 rekordow
+2026-12-18T10:51:35.924+01:00  INFO 17088 --- [jpa] [http-nio-8080-exec-5] ACCESS                                   : GET /api/locations -> 200 (3 ms) | klient: 0:0:0:0:0:0:0:1 | origin: http://localhost:53660 | user-agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36
+2026-12-18T10:51:37.310+01:00  INFO 17088 --- [jpa] [http-nio-8080-exec-6] c.example.jpa.api.WeatherApiController   : Pobrano lokalizacje id=2 (Police, PL)
+2026-12-18T10:51:37.311+01:00  INFO 17088 --- [jpa] [http-nio-8080-exec-7] c.example.jpa.api.WeatherApiController   : Pobrano pomiary dla lokalizacji id=2 (Police): 2 rekordow
+2026-12-18T10:51:37.311+01:00  INFO 17088 --- [jpa] [http-nio-8080-exec-6] ACCESS                                   : GET /api/locations/2 -> 200 (2 ms) | klient: 0:0:0:0:0:0:0:1 | origin: http://localhost:53660 | user-agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36
+2026-12-18T10:51:37.311+01:00  INFO 17088 --- [jpa] [http-nio-8080-exec-7] ACCESS                                   : GET /api/locations/2/measurements -> 200 (2 ms) | klient: 0:0:0:0:0:0:0:1 | origin: http://localhost:53660 | user-agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36
+2026-12-18T10:53:40.220+01:00  INFO 17088 --- [jpa] [SpringApplicationShutdownHook] o.s.boot.tomcat.GracefulShutdown         : Commencing graceful shutdown. Waiting for active requests to complete
+2026-12-18T10:53:40.224+01:00  INFO 17088 --- [jpa] [tomcat-shutdown] o.s.boot.tomcat.GracefulShutdown         : Graceful shutdown complete
+2026-12-18T10:53:40.226+01:00  INFO 17088 --- [jpa] [SpringApplicationShutdownHook] j.LocalContainerEntityManagerFactoryBean : Closing JPA EntityManagerFactory for persistence unit 'default'
+2026-12-18T10:53:40.227+01:00  INFO 17088 --- [jpa] [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown initiated...
+2026-12-18T10:53:40.228+01:00  INFO 17088 --- [jpa] [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown completed.
